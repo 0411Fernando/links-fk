@@ -1,10 +1,15 @@
 body {
-  background-color: #43124d;
+  background-image: url('/src/fundonovo.jpg');
+  background-size: cover;        /* Estende/ajusta para cobrir toda a área */
+  background-position: top;   /* Centraliza o foco da imagem */
+  background-repeat: no-repeat;  /* Evita repetir a imagem em mosaico */
+  background-attachment: fixed;  /* Opcional: mantém o fundo fixo ao rolar */
+
   font-family: 'Poppins', sans-serif;
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  min-height: 100vh;             /* Melhor que height: 100vh se houver rolagem */
   margin: 0;
   color: #fff;
 }
@@ -15,12 +20,17 @@ body {
   text-align: center;
   max-width: 350px;
   width: 100%;
-  background: #43124d;
-background: linear-gradient(50deg,rgba(67, 18, 77, 1) 0%, rgba(202, 78, 230, 1) 50%, rgba(67, 18, 77, 1) 100%);padding: 40px;
+  background: #4e6b58;
+  background: linear-gradient(
+    50deg,
+    rgba(78, 107, 88, 1) 0%,
+    rgba(134, 166, 144, 1) 50%,
+    rgba(78, 107, 88, 1) 100%
+  );
+  padding: 40px;
   border-radius: 20px;
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
 }
-
 .profile-img {
   align-items: center;
   width: auto;
@@ -48,7 +58,7 @@ p {
 
 .links a {
   display: block;
-  background: rgb(52, 0, 89);
+  background: #496653;
   color: #ffffff;
   padding: 12px;
   margin: 10px 0;
@@ -59,5 +69,5 @@ p {
 }
 
 .links a:hover {
-  background: #7d26ca;
+  background:#183020;
 }

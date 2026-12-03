@@ -1,0 +1,73 @@
+body {
+  background-image: url('/src/fundonovo.jpg');
+  background-size: cover;        /* Estende/ajusta para cobrir toda a área */
+  background-position: top;   /* Centraliza o foco da imagem */
+  background-repeat: no-repeat;  /* Evita repetir a imagem em mosaico */
+  background-attachment: fixed;  /* Opcional: mantém o fundo fixo ao rolar */
+
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;             /* Melhor que height: 100vh se houver rolagem */
+  margin: 0;
+  color: #fff;
+}
+
+.container {
+  margin-left: 10%;
+  margin-right: 10%;
+  text-align: center;
+  max-width: 350px;
+  width: 100%;
+  background: #4e6b58;
+  background: linear-gradient(
+    50deg,
+    rgba(78, 107, 88, 1) 0%,
+    rgba(134, 166, 144, 1) 50%,
+    rgba(78, 107, 88, 1) 100%
+  );
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+.profile-img {
+  align-items: center;
+  width: auto;
+  height: 70px;
+  object-fit: cover;
+
+}
+
+.icones {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+h1 {
+  margin: 15px 0 5px;
+  font-size: 1.5em;
+}
+
+p {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.links a {
+  display: block;
+  background: #496653;
+  color: #ffffff;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  background:#183020;
+}
